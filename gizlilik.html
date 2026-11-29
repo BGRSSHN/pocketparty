@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gizlilik Politikası • PocketParty</title>
+  <meta name="description" content="PocketParty mobil uygulamasının gizlilik politikası.">
+  <link rel="icon" href="icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="logo" href="./"><img src="icon.png" alt="" width="34" height="34">PocketParty</a>
+      <nav class="nav" aria-label="Ana menü">
+        <a href="./">Oyunlar</a>
+        <a href="gizlilik.html" aria-current="page">Gizlilik</a>
+        <a href="kvkk.html">KVKK</a>
+        <a href="hesap-silme.html">Hesap Silme</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap narrow doc">
+    <div class="doc-head">
+      <h1>Gizlilik Politikası</h1>
+      <p>Yürürlük ve son güncelleme tarihi: 29 Kasım 2026</p>
+    </div>
+
+    <nav class="toc" aria-label="İçindekiler">
+      <strong>İçindekiler</strong>
+      <ol>
+        <li><a href="#veri-sorumlusu">Veri sorumlusu</a></li>
+        <li><a href="#toplanan-veriler">Topladığımız veriler</a></li>
+        <li><a href="#toplanmayanlar">Toplamadığımız veriler</a></li>
+        <li><a href="#amaclar">Kullanım amaçları ve hukuki sebepler</a></li>
+        <li><a href="#paylasim">Üçüncü taraflar ve yurt dışı aktarım</a></li>
+        <li><a href="#reklam">Reklamlar</a></li>
+        <li><a href="#satin-alma">Uygulama içi satın almalar</a></li>
+        <li><a href="#saklama">Saklama süreleri</a></li>
+        <li><a href="#hesap-silme">Hesap ve veri silme</a></li>
+        <li><a href="#haklar">Haklarınız</a></li>
+        <li><a href="#cocuklar">Çocukların gizliliği</a></li>
+        <li><a href="#guvenlik">Güvenlik</a></li>
+        <li><a href="#degisiklikler">Değişiklikler</a></li>
+        <li><a href="#iletisim">İletişim</a></li>
+      </ol>
+    </nav>
+
+      <section>
+        <p>
+          Bu politika, <strong>PocketParty</strong> mobil uygulamasını (iOS ve Android) kullanırken
+          hangi kişisel verilerinizin işlendiğini, neden işlendiğini ve bu veriler üzerindeki
+          haklarınızı açıklar. Politika, 6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) ve
+          Avrupa Birliği Genel Veri Koruma Tüzüğü (GDPR) dikkate alınarak hazırlanmıştır. KVKK m.10
+          kapsamındaki aydınlatma metnine <a href="kvkk.html">buradan</a> ulaşabilirsiniz.
+        </p>
+      </section>
+
+      <section id="veri-sorumlusu">
+        <h2>1. Veri sorumlusu</h2>
+        <p>
+          Kişisel verileriniz, veri sorumlusu sıfatıyla <strong>Ahsen Ceyda Şahin</strong>
+          (“geliştirici”, “biz”) tarafından işlenir. Her türlü soru ve talebiniz için:
+          <a href="mailto:pockettparty@gmail.com">pockettparty@gmail.com</a>
+        </p>
+      </section>
+
+      <section id="toplanan-veriler">
+        <h2>2. Topladığımız veriler</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Veri</th><th>Ne zaman</th><th>Nerede saklanır</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>E-posta adresi</strong></td>
+                <td>E-posta ile, Google ile veya Apple ile kayıt olduğunuzda. Apple ile girişte
+                  e-postanızı gizlemeyi seçerseniz Apple’ın verdiği yönlendirme adresi kaydedilir.</td>
+                <td>Firebase Authentication</td>
+              </tr>
+              <tr>
+                <td><strong>Şifre</strong></td>
+                <td>E-posta ile kayıtta. Şifreniz Firebase tarafından şifrelenmiş (hash) olarak
+                  saklanır; biz göremeyiz.</td>
+                <td>Firebase Authentication</td>
+              </tr>
+              <tr>
+                <td><strong>Oyuncu adı</strong></td>
+                <td>Uygulamada belirlediğiniz takma ad. Google veya Apple ile girişte bu hesaptaki
+                  adınız varsayılan olarak kullanılabilir; dilediğiniz zaman değiştirebilirsiniz.</td>
+                <td>Firebase Authentication, oyun odaları ve cihazınız</td>
+              </tr>
+              <tr>
+                <td><strong>Kullanıcı kimliği (UID)</strong></td>
+                <td>Kayıtlı veya misafir her hesap için otomatik oluşturulan rastgele kimlik.</td>
+                <td>Firebase Authentication ve oyun odaları</td>
+              </tr>
+              <tr>
+                <td><strong>Oyun verileri</strong></td>
+                <td>Oda kodu, oyundaki hamleleriniz, yazdığınız cevaplar (ör. İsim-Şehir kelimeleri),
+                  skorlar ve odaya katılma zamanı.</td>
+                <td>Firebase Realtime Database</td>
+              </tr>
+              <tr>
+                <td><strong>Reklam ve cihaz verileri</strong></td>
+                <td>Reklam gösterildiğinde: reklam kimliği (IDFA / Android Advertising ID), IP adresi,
+                  cihaz modeli, işletim sistemi ve reklam etkileşimleri.</td>
+                <td>Google AdMob (<a href="#reklam">bkz. Reklamlar</a>)</td>
+              </tr>
+              <tr>
+                <td><strong>Satın alma durumu</strong></td>
+                <td>“Reklamları kaldır” satın alımını yaptığınızda yalnızca satın alımın geçerli olup
+                  olmadığı bilgisi.</td>
+                <td>App Store / Google Play ve hesabınız</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>
+          <strong>Diğer oyuncuların gördükleri:</strong> Bir odaya katıldığınızda oyuncu adınız,
+          hamleleriniz ve oyun içi cevaplarınız aynı odadaki diğer oyunculara gösterilir. E-posta
+          adresiniz başka oyunculara asla gösterilmez.
+        </p>
+        <p>
+          <strong>Misafir girişi:</strong> Misafir olarak oynadığınızda e-posta veya ad soyad
+          istenmez; yalnızca anonim bir kullanıcı kimliği ve seçtiğiniz oyuncu adı işlenir.
+        </p>
+      </section>
+
+      <section id="toplanmayanlar">
+        <h2>3. Toplamadığımız veriler</h2>
+        <ul>
+          <li>Konum, rehber, fotoğraf, kamera veya mikrofon verisi toplamayız.</li>
+          <li>Uygulama içinde ayrıca bir analitik veya kullanıcı takip aracı kullanmayız.</li>
+          <li>Kredi kartı veya ödeme bilgilerinizi görmeyiz; ödemeler tamamen Apple ve Google tarafından işlenir.</li>
+          <li>Verilerinizi satmayız.</li>
+        </ul>
+      </section>
+
+      <section id="amaclar">
+        <h2>4. Kullanım amaçları ve hukuki sebepler</h2>
+        <ul>
+          <li><strong>Hesabınızı oluşturmak ve oturumunuzu açık tutmak</strong> — sözleşmenin kurulması ve ifası (KVKK m.5/2-c, GDPR m.6/1-b).</li>
+          <li><strong>Çok oyunculu oyun odalarını çalıştırmak</strong> (oda kurma, katılma, hamleleri rakibe iletme, skor hesaplama) — sözleşmenin ifası.</li>
+          <li><strong>Şifre sıfırlama ve hesap silme taleplerini yerine getirmek</strong> — sözleşmenin ifası ve hukuki yükümlülük.</li>
+          <li><strong>Reklam göstermek</strong> — uygulamayı ücretsiz sunabilmek için meşru menfaat; kişiselleştirilmiş reklamlar yalnızca açık rızanızla (KVKK m.5/1, GDPR m.6/1-a).</li>
+          <li><strong>Kötüye kullanımı önlemek ve güvenliği sağlamak</strong> — meşru menfaat.</li>
+        </ul>
+      </section>
+
+      <section id="paylasim">
+        <h2>5. Üçüncü taraflar ve yurt dışı aktarım</h2>
+        <p>Verilerinizi yalnızca uygulamanın çalışması için gereken aşağıdaki hizmet sağlayıcılarla paylaşırız:</p>
+        <ul>
+          <li><strong>Google Firebase</strong> (Authentication ve Realtime Database) — hesap ve oyun verilerinin saklanması. Oyun veritabanı sunucuları Avrupa’da (Belçika, europe-west1) bulunur. <a href="https://firebase.google.com/support/privacy" rel="noopener">Firebase gizlilik bilgileri</a></li>
+          <li><strong>Google ile Giriş</strong> ve <strong>Apple ile Giriş</strong> — yalnızca bu yöntemle giriş yapmayı seçerseniz.</li>
+          <li><strong>Google AdMob</strong> — reklam gösterimi. <a href="https://policies.google.com/privacy" rel="noopener">Google Gizlilik Politikası</a></li>
+          <li><strong>Apple App Store ve Google Play</strong> — uygulama içi satın almaların işlenmesi.</li>
+        </ul>
+        <p>
+          Bu sağlayıcıların sunucuları Türkiye dışında bulunduğundan, verileriniz KVKK m.9
+          kapsamında yurt dışına aktarılmaktadır. Aktarım, hizmetin sunulabilmesi için zorunludur ve
+          sağlayıcıların standart sözleşme hükümleri ile güvenlik önlemlerine dayanır.
+          Yasal bir zorunluluk olmadıkça verilerinizi başka kimseyle paylaşmayız.
+        </p>
+      </section>
+
+      <section id="reklam">
+        <h2>6. Reklamlar</h2>
+        <p>
+          PocketParty, reklam göstermek için <strong>Google AdMob</strong> kullanır. AdMob, reklam
+          sunmak, reklam performansını ölçmek ve dolandırıcılığı önlemek amacıyla cihazınızın reklam
+          kimliğini ve yukarıda belirtilen cihaz verilerini işleyebilir.
+        </p>
+        <ul>
+          <li><strong>iOS:</strong> Uygulama, size kişiselleştirilmiş reklam göstermek için izin ister (App Tracking Transparency). İzin vermezseniz yalnızca kişiselleştirilmemiş reklamlar gösterilir.</li>
+          <li><strong>Avrupa Ekonomik Alanı ve Birleşik Krallık:</strong> Reklamlar yüklenmeden önce Google’ın rıza formu ile onayınız alınır.</li>
+          <li><strong>Android:</strong> Ayarlar → Gizlilik → Reklamlar bölümünden reklam kimliğinizi sıfırlayabilir veya silebilirsiniz.</li>
+        </ul>
+        <p>“Reklamları kaldır” satın alımı yapıldığında uygulamada reklam gösterilmez.</p>
+      </section>
+
+      <section id="satin-alma">
+        <h2>7. Uygulama içi satın almalar</h2>
+        <p>
+          Satın almalar Apple App Store veya Google Play üzerinden yapılır ve bu platformların
+          koşullarına tabidir. Ödeme bilgilerinizi görmeyiz ve saklamayız. Satın alımınızı başka bir
+          cihazda kullanmak için uygulamadaki “Satın alımları geri yükle” seçeneğini kullanabilirsiniz.
+          İade talepleri Apple veya Google üzerinden yapılır.
+        </p>
+      </section>
+
+      <section id="saklama">
+        <h2>8. Saklama süreleri</h2>
+        <ul>
+          <li><strong>Hesap verileri</strong> (e-posta, oyuncu adı, UID): hesabınızı silene kadar.</li>
+          <li><strong>Oyun odaları ve içindeki veriler:</strong> geçicidir; 6 saatten eski odalar otomatik olarak silinir.</li>
+          <li><strong>Cihazınızdaki veriler</strong> (oyuncu adı, oturum): uygulamayı silene veya çıkış yapana kadar.</li>
+          <li><strong>Reklam verileri:</strong> Google’ın kendi saklama politikalarına göre.</li>
+          <li><strong>Destek e-postaları:</strong> talebiniz sonuçlandıktan sonra en fazla 1 yıl.</li>
+        </ul>
+      </section>
+
+      <section id="hesap-silme">
+        <h2>9. Hesap ve veri silme</h2>
+        <p>
+          Hesabınızı uygulama içinden istediğiniz an kalıcı olarak silebilir veya e-posta ile silme
+          talebinde bulunabilirsiniz. Adımlar ve hangi verilerin silindiği
+          <a href="hesap-silme.html">Hesap Silme</a> sayfasında açıklanmıştır.
+        </p>
+      </section>
+
+      <section id="haklar">
+        <h2>10. Haklarınız</h2>
+        <p>KVKK m.11 ve GDPR kapsamında şu haklara sahipsiniz:</p>
+        <ul>
+          <li>Kişisel verilerinizin işlenip işlenmediğini öğrenme ve bilgi talep etme,</li>
+          <li>İşleme amacını ve amaca uygun kullanılıp kullanılmadığını öğrenme,</li>
+          <li>Verilerin aktarıldığı üçüncü kişileri bilme,</li>
+          <li>Eksik veya yanlış işlenmiş verilerin düzeltilmesini isteme,</li>
+          <li>Verilerin silinmesini veya yok edilmesini isteme,</li>
+          <li>İşlemeye itiraz etme ve verdiğiniz rızayı geri alma,</li>
+          <li>Kanuna aykırı işleme nedeniyle zarara uğramanız hâlinde zararın giderilmesini talep etme,</li>
+          <li>(GDPR) Verilerinizi taşınabilir biçimde alma ve denetim makamına şikâyette bulunma.</li>
+        </ul>
+        <p>
+          Taleplerinizi <a href="mailto:pockettparty@gmail.com">pockettparty@gmail.com</a> adresine
+          iletebilirsiniz; en geç 30 gün içinde yanıtlanır. Türkiye’de Kişisel Verileri Koruma
+          Kurulu’na başvurma hakkınız saklıdır.
+        </p>
+      </section>
+
+      <section id="cocuklar">
+        <h2>11. Çocukların gizliliği</h2>
+        <p>
+          PocketParty 13 yaşın altındaki çocuklara yönelik değildir ve bu yaştaki çocuklardan bilerek
+          kişisel veri toplamayız. 13 yaşın altındaki bir çocuğun veri paylaştığını fark ederseniz
+          bize yazın; ilgili hesabı ve verileri sileriz.
+        </p>
+      </section>
+
+      <section id="guvenlik">
+        <h2>12. Güvenlik</h2>
+        <p>
+          Tüm veri iletişimi şifreli bağlantı (HTTPS/TLS) üzerinden yapılır. Oyun veritabanına yalnızca
+          oturum açmış kullanıcılar erişebilir ve şifreler hiçbir zaman açık metin olarak saklanmaz.
+          Yine de internet üzerinden yapılan hiçbir iletimin yüzde yüz güvenli olduğu garanti edilemez.
+        </p>
+      </section>
+
+      <section id="degisiklikler">
+        <h2>13. Değişiklikler</h2>
+        <p>
+          Bu politikayı zaman zaman güncelleyebiliriz. Güncel sürüm her zaman bu sayfada yayınlanır ve
+          yukarıdaki “son güncelleme” tarihi değiştirilir.
+        </p>
+      </section>
+
+      <section id="iletisim">
+        <h2>14. İletişim</h2>
+        <p>
+          Veri sorumlusu: Ahsen Ceyda Şahin<br>
+          E-posta: <a href="mailto:pockettparty@gmail.com">pockettparty@gmail.com</a>
+        </p>
+      </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>© 2026 PocketParty</span>
+      <nav aria-label="Alt menü">
+        <a href="gizlilik.html">Gizlilik Politikası</a>
+        <a href="kvkk.html">KVKK Aydınlatma Metni</a>
+        <a href="hesap-silme.html">Hesap Silme</a>
+        <a href="mailto:pockettparty@gmail.com">İletişim</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
